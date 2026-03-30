@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Guidance Tool</title>
+</head>
+<body style="font-family: Arial; text-align:center; margin-top:50px;">
+
+    <h1>🎓 Student Guidance Tool</h1>
+    <p>Select your interest:</p>
+
+    <select id="career">
+        <option value="web">Web Development</option>
+        <option value="ai">Artificial Intelligence</option>
+        <option value="c">C Programming</option>
+    </select>
+
+    <br><br>
+    <button onclick="guide()">Get Guidance</button>
+
+    <h2 id="result"></h2>
+
+    <script>
+        function guide() {
+            let choice = document.getElementById("career").value;
+            let result = "";
+
+            if(choice === "web") {
+                result = "Learn HTML, CSS, JavaScript → Build projects → Apply for internships.";
+            }
+            else if(choice === "ai") {
+                result = "Start with Python → Learn ML basics → Build AI mini projects.";
+            }
+            else {
+                result = "Master C basics → Practice problems → Learn Data Structures.";
+            }
+
+            document.getElementById("result").innerText = result;
+        }
+    </script>
+
+</body>
+</html>
